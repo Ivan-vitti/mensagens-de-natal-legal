@@ -25,7 +25,7 @@ section + section { border-top: 1px solid; margin-top: 3rem; }
 <li>O app não tem cadastro nem senha.</li>
 <li>Suas fotos, vídeos, metas e carta ficam no seu celular. Nós não recebemos.</li>
 <li>Uma foto só sai do celular se você usar a <b>foto com IA</b> e confirmar o envio.</li>
-<li>O app usa serviços do Google para anúncios, dados de uso, falhas e compra.</li>
+<li>O app usa serviços do Google para anúncios, dados de uso e compra.</li>
 <li>Você pode desligar os dados de uso em <b>Ajustes</b>.</li>
 <li>Nós não vendemos suas fotos, seus textos nem seu nome.</li>
 </ul>
@@ -47,11 +47,9 @@ section + section { border-top: 1px solid; margin-top: 3rem; }
 <h2>4. O que sai do celular</h2>
 <p><b>Dados de uso (Google Analytics para Firebase).</b> Telas abertas, botões usados, modelo do celular, versão, idioma, região aproximada, código da instalação e, se o celular permitir, o ID de publicidade. Serve para entender o que funciona e melhorar o app. Não vão seu nome, seus textos nem suas fotos.</p>
 
-<p><b>Falhas (Firebase Crashlytics).</b> Quando o app trava: o ponto do erro, o modelo do celular, a versão, a memória e um código da instalação. Serve para corrigir o defeito.</p>
+<p><b>Configuração do app (Firebase Remote Config).</b> Usa um identificador da instalação e informações técnicas, como a versão do app e do sistema, país, idioma e fuso horário, para aplicar os ajustes do app.</p>
 
-<p><b>Configuração do app (Firebase Remote Config).</b> Um código da instalação e a versão do app, para receber ajustes, como ligar ou desligar uma função.</p>
-
-<p><b>Anúncios (Google AdMob).</b> ID de publicidade, endereço IP, dados do celular, local aproximado e o que você faz com o anúncio. Serve para mostrar e medir anúncios e evitar fraude. O Google e seus parceiros também usam esses dados do jeito deles: veja <a href="https://policies.google.com/technologies/partner-sites">como o Google usa os dados</a>. Quem compra o app sem anúncios para de pedir anúncios.</p>
+<p><b>Anúncios (Google AdMob).</b> ID de publicidade, endereço IP, dados do celular, local aproximado e o que você faz com o anúncio. Serve para mostrar e medir anúncios e evitar fraude. O Google e seus parceiros também usam esses dados do jeito deles: veja <a href="https://policies.google.com/technologies/partner-sites">como o Google usa os dados</a>. Quem compra o app sem anúncios para de pedir anúncios. O SDK de anúncios também pode coletar informações de diagnóstico, como desempenho e registros de falhas.</p>
 
 <p><b>Compra (Google Play).</b> Quem recebe o pagamento é a Google Play. Nós não vemos o número do seu cartão. O app só fica sabendo se a compra está ativa.</p>
 
@@ -89,7 +87,6 @@ section + section { border-top: 1px solid; margin-top: 3rem; }
 <ul>
 <li><b>No celular:</b> até você apagar no app, limpar os dados ou desinstalar.</li>
 <li><b>Dados de uso:</b> até 14 meses no Google Analytics.</li>
-<li><b>Falhas:</b> 90 dias no Crashlytics.</li>
 <li><b>Contador de IP da IA:</b> até 2 dias.</li>
 <li><b>Mensagem e foto com IA:</b> só durante o pedido, no nosso servidor.</li>
 <li><b>E-mails:</b> enquanto for preciso para resolver o assunto ou cumprir a lei.</li>
@@ -106,7 +103,7 @@ section + section { border-top: 1px solid; margin-top: 3rem; }
 
 <h2>10. Suas escolhas e seus direitos</h2>
 <ul>
-<li><b>Desligar dados de uso e falhas:</b> Ajustes, em Privacidade e termos.</li>
+<li><b>Desligar dados de uso:</b> Ajustes, em Privacidade e termos.</li>
 <li><b>Mudar a escolha dos anúncios:</b> Ajustes, em Opções de privacidade, onde ela aparecer. No Android, você também pode apagar o ID de publicidade nas configurações do Google.</li>
 <li><b>Tirar as permissões:</b> configurações do celular.</li>
 <li><b>Apagar o que está no celular:</b> limpe os dados do app ou desinstale. O que você salvou na galeria ou enviou continua lá.</li>
@@ -137,7 +134,7 @@ section + section { border-top: 1px solid; margin-top: 3rem; }
 <li>The app has no sign-up and no password.</li>
 <li>Your photos, videos, goals and letter stay on your phone. We do not receive them.</li>
 <li>A photo only leaves your phone if you use the <b>AI photo</b> and confirm sending it.</li>
-<li>The app uses Google services for ads, usage data, crashes and purchases.</li>
+<li>The app uses Google services for ads, usage data and purchases.</li>
 <li>You can turn usage data off in <b>Settings</b>.</li>
 <li>We do not sell your photos, your texts or your name.</li>
 </ul>
@@ -159,11 +156,9 @@ section + section { border-top: 1px solid; margin-top: 3rem; }
 <h2>4. What leaves your phone</h2>
 <p><b>Usage data (Google Analytics for Firebase).</b> Screens opened, buttons used, phone model, version, language, approximate region, installation code and, if the phone allows it, the advertising ID. It helps us understand what works and improve the app. Your name, texts and photos are not included.</p>
 
-<p><b>Crashes (Firebase Crashlytics).</b> When the app crashes: where the error happened, phone model, version, memory and an installation code. It helps us fix the fault.</p>
+<p><b>App settings (Firebase Remote Config).</b> It uses an installation identifier and technical information such as app and OS versions, country, language and time zone to apply app settings.</p>
 
-<p><b>App settings (Firebase Remote Config).</b> An installation code and the app version, to receive adjustments such as turning a feature on or off.</p>
-
-<p><b>Ads (Google AdMob).</b> Advertising ID, IP address, phone data, approximate location and what you do with the ad. Used to show and measure ads and prevent fraud. Google and its partners also use this data in their own way: see <a href="https://policies.google.com/technologies/partner-sites">how Google uses data</a>. People who buy the ad-free app stop requesting ads.</p>
+<p><b>Ads (Google AdMob).</b> Advertising ID, IP address, phone data, approximate location and what you do with the ad. Used to show and measure ads and prevent fraud. Google and its partners also use this data in their own way: see <a href="https://policies.google.com/technologies/partner-sites">how Google uses data</a>. People who buy the ad-free app stop requesting ads. The ads SDK may also collect diagnostic information, such as performance data and crash logs.</p>
 
 <p><b>Purchase (Google Play).</b> Google Play takes the payment. We do not see your card number. The app only knows whether the purchase is active.</p>
 
@@ -201,7 +196,6 @@ section + section { border-top: 1px solid; margin-top: 3rem; }
 <ul>
 <li><b>On your phone:</b> until you delete it in the app, clear the data or uninstall.</li>
 <li><b>Usage data:</b> up to 14 months in Google Analytics.</li>
-<li><b>Crashes:</b> 90 days in Crashlytics.</li>
 <li><b>AI IP counter:</b> up to 2 days.</li>
 <li><b>AI message and photo:</b> only during the request, on our server.</li>
 <li><b>E-mails:</b> as long as needed to settle the matter or follow the law.</li>
@@ -218,7 +212,7 @@ section + section { border-top: 1px solid; margin-top: 3rem; }
 
 <h2>10. Your choices and your rights</h2>
 <ul>
-<li><b>Turn off usage and crash data:</b> Settings, under Privacy and terms.</li>
+<li><b>Turn off usage data:</b> Settings, under Privacy and terms.</li>
 <li><b>Change your ads choice:</b> Settings, under Privacy options, where it appears. On Android, you can also delete the advertising ID in the Google settings.</li>
 <li><b>Remove permissions:</b> in the phone settings.</li>
 <li><b>Delete what is on the phone:</b> clear the app data or uninstall. What you saved to the gallery or sent stays there.</li>
@@ -249,7 +243,7 @@ section + section { border-top: 1px solid; margin-top: 3rem; }
 <li>La app no tiene registro ni contraseña.</li>
 <li>Tus fotos, videos, metas y carta quedan en tu celular. Nosotros no los recibimos.</li>
 <li>Una foto solo sale del celular si usas la <b>foto con IA</b> y confirmas el envío.</li>
-<li>La app usa servicios de Google para anuncios, datos de uso, fallas y compras.</li>
+<li>La app usa servicios de Google para anuncios, datos de uso y compras.</li>
 <li>Puedes desactivar los datos de uso en <b>Ajustes</b>.</li>
 <li>No vendemos tus fotos, tus textos ni tu nombre.</li>
 </ul>
@@ -271,11 +265,9 @@ section + section { border-top: 1px solid; margin-top: 3rem; }
 <h2>4. Lo que sale del celular</h2>
 <p><b>Datos de uso (Google Analytics para Firebase).</b> Pantallas abiertas, botones usados, modelo del celular, versión, idioma, región aproximada, código de la instalación y, si el celular lo permite, el ID de publicidad. Sirve para entender qué funciona y mejorar la app. No van tu nombre, tus textos ni tus fotos.</p>
 
-<p><b>Fallas (Firebase Crashlytics).</b> Cuando la app se cierra por error: el punto de la falla, el modelo del celular, la versión, la memoria y un código de la instalación. Sirve para corregir el defecto.</p>
+<p><b>Configuración de la app (Firebase Remote Config).</b> Usa un identificador de la instalación e información técnica, como la versión de la app y del sistema, el país, el idioma y la zona horaria, para aplicar los ajustes.</p>
 
-<p><b>Configuración de la app (Firebase Remote Config).</b> Un código de la instalación y la versión de la app, para recibir ajustes, como activar o desactivar una función.</p>
-
-<p><b>Anuncios (Google AdMob).</b> ID de publicidad, dirección IP, datos del celular, ubicación aproximada y lo que haces con el anuncio. Sirve para mostrar y medir anuncios y evitar fraudes. Google y sus socios también usan estos datos a su manera: mira <a href="https://policies.google.com/technologies/partner-sites">cómo usa Google los datos</a>. Quien compra la app sin anuncios deja de pedir anuncios.</p>
+<p><b>Anuncios (Google AdMob).</b> ID de publicidad, dirección IP, datos del celular, ubicación aproximada y lo que haces con el anuncio. Sirve para mostrar y medir anuncios y evitar fraudes. Google y sus socios también usan estos datos a su manera: mira <a href="https://policies.google.com/technologies/partner-sites">cómo usa Google los datos</a>. Quien compra la app sin anuncios deja de pedir anuncios. El SDK de anuncios también puede recopilar información de diagnóstico, como datos de rendimiento y registros de fallas.</p>
 
 <p><b>Compra (Google Play).</b> Quien recibe el pago es Google Play. No vemos el número de tu tarjeta. La app solo sabe si la compra está activa.</p>
 
@@ -313,7 +305,6 @@ section + section { border-top: 1px solid; margin-top: 3rem; }
 <ul>
 <li><b>En el celular:</b> hasta que lo borres en la app, limpies los datos o la desinstales.</li>
 <li><b>Datos de uso:</b> hasta 14 meses en Google Analytics.</li>
-<li><b>Fallas:</b> 90 días en Crashlytics.</li>
 <li><b>Contador de IP de la IA:</b> hasta 2 días.</li>
 <li><b>Mensaje y foto con IA:</b> solo durante el pedido, en nuestro servidor.</li>
 <li><b>Correos:</b> mientras haga falta para resolver el asunto o cumplir la ley.</li>
@@ -330,7 +321,7 @@ section + section { border-top: 1px solid; margin-top: 3rem; }
 
 <h2>10. Tus opciones y tus derechos</h2>
 <ul>
-<li><b>Desactivar datos de uso y fallas:</b> Ajustes, en Privacidad y términos.</li>
+<li><b>Desactivar datos de uso:</b> Ajustes, en Privacidad y términos.</li>
 <li><b>Cambiar la elección de los anuncios:</b> Ajustes, en Opciones de privacidad, donde aparezca. En Android también puedes borrar el ID de publicidad en los ajustes de Google.</li>
 <li><b>Quitar permisos:</b> en los ajustes del celular.</li>
 <li><b>Borrar lo que está en el celular:</b> borra los datos de la app o desinstálala. Lo que guardaste en la galería o enviaste sigue allí.</li>
@@ -361,7 +352,7 @@ section + section { border-top: 1px solid; margin-top: 3rem; }
 <li>Die App hat keine Anmeldung und kein Passwort.</li>
 <li>Deine Fotos, Videos, Ziele und dein Brief bleiben auf deinem Handy. Wir erhalten sie nicht.</li>
 <li>Ein Foto verlässt das Handy nur, wenn du das <b>KI-Foto</b> nutzt und das Senden bestätigst.</li>
-<li>Die App nutzt Google-Dienste für Werbung, Nutzungsdaten, Abstürze und Käufe.</li>
+<li>Die App nutzt Google-Dienste für Werbung, Nutzungsdaten und Käufe.</li>
 <li>Du kannst die Nutzungsdaten in den <b>Einstellungen</b> ausschalten.</li>
 <li>Wir verkaufen weder deine Fotos noch deine Texte oder deinen Namen.</li>
 </ul>
@@ -383,11 +374,9 @@ section + section { border-top: 1px solid; margin-top: 3rem; }
 <h2>4. Was das Handy verlässt</h2>
 <p><b>Nutzungsdaten (Google Analytics für Firebase).</b> Geöffnete Bildschirme, genutzte Schaltflächen, Handymodell, Version, Sprache, ungefähre Region, Installationscode und, falls das Handy es erlaubt, die Werbe-ID. So verstehen wir, was funktioniert, und verbessern die App. Dein Name, deine Texte und deine Fotos sind nicht dabei.</p>
 
-<p><b>Abstürze (Firebase Crashlytics).</b> Wenn die App abstürzt: Fehlerstelle, Handymodell, Version, Speicher und ein Installationscode. So können wir den Fehler beheben.</p>
+<p><b>App-Einstellungen (Firebase Remote Config).</b> Für die Einstellungen werden eine Installationskennung und technische Angaben wie App- und Betriebssystemversion, Land, Sprache und Zeitzone verwendet.</p>
 
-<p><b>App-Einstellungen (Firebase Remote Config).</b> Ein Installationscode und die App-Version, um Anpassungen zu erhalten, etwa das Ein- oder Ausschalten einer Funktion.</p>
-
-<p><b>Werbung (Google AdMob).</b> Werbe-ID, IP-Adresse, Gerätedaten, ungefährer Standort und was du mit der Anzeige machst. Dient dazu, Werbung zu zeigen und zu messen und Betrug zu verhindern. Google und seine Partner nutzen diese Daten auch auf ihre Weise: siehe <a href="https://policies.google.com/technologies/partner-sites">wie Google Daten verwendet</a>. Wer die werbefreie App kauft, fordert keine Werbung mehr an.</p>
+<p><b>Werbung (Google AdMob).</b> Werbe-ID, IP-Adresse, Gerätedaten, ungefährer Standort und was du mit der Anzeige machst. Dient dazu, Werbung zu zeigen und zu messen und Betrug zu verhindern. Google und seine Partner nutzen diese Daten auch auf ihre Weise: siehe <a href="https://policies.google.com/technologies/partner-sites">wie Google Daten verwendet</a>. Wer die werbefreie App kauft, fordert keine Werbung mehr an. Das Werbe-SDK kann auch Diagnosedaten wie Leistungsdaten und Absturzprotokolle erfassen.</p>
 
 <p><b>Kauf (Google Play).</b> Die Zahlung geht an Google Play. Wir sehen deine Kartennummer nicht. Die App weiß nur, ob der Kauf aktiv ist.</p>
 
@@ -425,7 +414,6 @@ section + section { border-top: 1px solid; margin-top: 3rem; }
 <ul>
 <li><b>Auf dem Handy:</b> bis du es in der App löschst, die Daten entfernst oder die App deinstallierst.</li>
 <li><b>Nutzungsdaten:</b> bis zu 14 Monate in Google Analytics.</li>
-<li><b>Abstürze:</b> 90 Tage in Crashlytics.</li>
 <li><b>IP-Zähler der KI:</b> bis zu 2 Tage.</li>
 <li><b>KI-Nachricht und KI-Foto:</b> auf unserem Server nur während der Anfrage.</li>
 <li><b>E-Mails:</b> solange es für die Klärung oder nach dem Gesetz nötig ist.</li>
@@ -442,7 +430,7 @@ section + section { border-top: 1px solid; margin-top: 3rem; }
 
 <h2>10. Deine Wahl und deine Rechte</h2>
 <ul>
-<li><b>Nutzungs- und Absturzdaten ausschalten:</b> Einstellungen, unter Datenschutz und Bedingungen.</li>
+<li><b>Nutzungsdaten ausschalten:</b> Einstellungen, unter Datenschutz und Bedingungen.</li>
 <li><b>Werbeauswahl ändern:</b> Einstellungen, unter Datenschutzoptionen, sofern angezeigt. Bei Android kannst du auch die Werbe-ID in den Google-Einstellungen löschen.</li>
 <li><b>Berechtigungen entziehen:</b> in den Einstellungen des Handys.</li>
 <li><b>Daten auf dem Handy löschen:</b> App-Daten löschen oder deinstallieren. Was du in der Galerie gespeichert oder gesendet hast, bleibt dort.</li>
